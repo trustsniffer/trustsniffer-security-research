@@ -1,52 +1,100 @@
 {
-  "dataset": "Sanctioned and frozen USDT/USDC wallets",
-  "publisher": "Trustsniffer Security Research",
-  "snapshot_date": "2026-09-14",
-  "scope": "Addresses whose most recent recorded state on the USDT or USDC contract is frozen, on Ethereum and Tron.",
-  "designations": {
-    "issuer_freeze": "The token issuer blacklisted the address at the contract level. Observable on-chain. Not by itself a government sanction.",
-    "sanctions_listed": "The record additionally carries a government designation or seizure-order attribution (for example OFAC, NBCTF, a national seizure order)."
-  },
-  "fields": [
-    "address",
-    "chain",
-    "token",
-    "designation",
-    "attribution",
-    "source_note",
-    "first_recorded"
-  ],
-  "chains": {
-    "ethereum": {
-      "total": 3130,
-      "sanctions_listed": 127,
-      "issuer_freeze": 3003,
-      "unfrozen_excluded": 384,
-      "malformed_excluded": 0,
-      "by_token": {
-        "USDC": 416,
-        "USDT": 2714
+  "dataset": "Stablecoin freezes and releases (USDT, USDC)",
+  "publisher": "TrustSniffer",
+  "homepage": "https://trustsniffer.com/usdt-freeze-tracker",
+  "generated_at": "2026-12-07T16:01:27.025Z",
+  "first_action": "2017-11-28T16:59:39Z",
+  "latest_action": "2026-12-07T01:41:48Z",
+  "license": "CC BY 4.0",
+  "attribution": "TrustSniffer (https://trustsniffer.com)",
+  "what_a_row_is": "One action an issuer (Tether or Circle) executed on a public blockchain: adding an address to the token contract blacklist (\"frozen\") or removing it (\"released\"). Each row carries the transaction that did it.",
+  "what_a_row_is_not": "Not a government sanction, not a statement about who controls the address, and not the reason the issuer acted. The issuers do not publish reasons per address.",
+  "files": {
+    "stablecoin-freeze-events": {
+      "rows": 12582,
+      "columns": [
+        "time_utc",
+        "action",
+        "token",
+        "network",
+        "address",
+        "tx_hash",
+        "tx_url",
+        "balance_at_freeze",
+        "block"
+      ],
+      "by_action": {
+        "released": 1357,
+        "frozen": 11225
       },
-      "csv": "sanctioned-wallets-ethereum.csv",
-      "jsonl": "sanctioned-wallets-ethereum.jsonl"
+      "by_network": {
+        "ethereum": 3777,
+        "tron": 8705,
+        "polygon": 100
+      },
+      "by_token": {
+        "USDT": 11823,
+        "USDC": 759
+      }
     },
-    "tron": {
-      "total": 7388,
-      "sanctions_listed": 812,
-      "issuer_freeze": 6576,
-      "unfrozen_excluded": 954,
-      "malformed_excluded": 36,
-      "by_token": {
-        "USDT": 7388
-      },
-      "csv": "sanctioned-wallets-tron.csv",
-      "jsonl": "sanctioned-wallets-tron.jsonl"
+    "frozen-wallets-ethereum": {
+      "rows": 3380,
+      "columns": [
+        "address",
+        "network",
+        "token",
+        "frozen_since_utc",
+        "tx_hash",
+        "tx_url",
+        "balance_at_freeze"
+      ]
+    },
+    "frozen-wallets-tron": {
+      "rows": 7449,
+      "columns": [
+        "address",
+        "network",
+        "token",
+        "frozen_since_utc",
+        "tx_hash",
+        "tx_url",
+        "balance_at_freeze"
+      ]
+    },
+    "frozen-wallets-other-networks": {
+      "rows": 100,
+      "columns": [
+        "address",
+        "network",
+        "token",
+        "frozen_since_utc",
+        "tx_hash",
+        "tx_url",
+        "balance_at_freeze"
+      ],
+      "networks": {
+        "polygon": 100
+      }
+    }
+  },
+  "totals": {
+    "frozen_now": 10929,
+    "released_now": 1356,
+    "balance_at_freeze_of_frozen_now": 5476890229,
+    "by_token_frozen_now": {
+      "USDT": 10240,
+      "USDC": 689
+    },
+    "by_network_frozen_now": {
+      "ethereum": 3380,
+      "tron": 7449,
+      "polygon": 100
     }
   },
   "notes": {
-    "address_case": "Ethereum addresses are published lower-cased; compare case-insensitively (EIP-55 checksum casing carries no extra identity).",
-    "excluded": "Addresses whose latest recorded state is unfrozen, and malformed address strings, are excluded and counted per chain."
-  },
-  "license": "CC BY 4.0",
-  "caveat": "Point-in-time snapshot. Freezes are lifted and designations are amended; verify against the token contract and the publishing authority before relying on any row."
+    "balance_at_freeze": "Token units held at the address when it was frozen (1 unit is about 1 US dollar). Empty when it was not recorded.",
+    "address_case": "Ethereum-family addresses are lower-cased; compare case-insensitively. TRON addresses are case-sensitive.",
+    "coverage": "USDT on TRON and Ethereum; USDC on Ethereum and, since August 2026, on Polygon, Arbitrum, Optimism, Base and Avalanche. Actions before our own listening began were read back from the chains.",
+    "caveat": "A freeze can be lifted at any time. For a decision, read the token contract itself (isBlackListed for USDT, isBlacklisted for USDC) or use tools/freeze-check in this repository."
+  }
 }

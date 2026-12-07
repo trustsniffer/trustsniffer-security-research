@@ -7,7 +7,7 @@
 <meta name="description" content="How wallet exposure is assessed on public blockchains: direct versus indirect exposure, hop distance, fund-flow interpretation, why association is not proof, and where on-chain false positives come from.">
 <link rel="canonical" href="https://trustsniffer.github.io/trustsniffer-security-research/research/on-chain-wallet-risk.html">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Trustsniffer Security Research">
+<meta property="og:site_name" content="TrustSniffer Security Research">
 <meta property="og:title" content="On-Chain Wallet Risk Analysis: Signals, Context and Limitations">
 <meta property="og:description" content="Direct versus indirect exposure, hop distance, fund-flow interpretation, why association is not proof, and where on-chain false positives come from.">
 <meta property="og:url" content="https://trustsniffer.github.io/trustsniffer-security-research/research/on-chain-wallet-risk.html">
@@ -22,8 +22,8 @@
   "datePublished": "2026-09-14",
   "dateModified": "2026-09-14",
   "inLanguage": "en",
-  "author": { "@type": "Organization", "name": "Trustsniffer Security Research", "url": "https://trustsniffer.github.io/trustsniffer-security-research/" },
-  "publisher": { "@type": "Organization", "name": "Trustsniffer Security Research", "url": "https://trustsniffer.github.io/trustsniffer-security-research/" },
+  "author": { "@type": "Organization", "name": "TrustSniffer Security Research", "url": "https://trustsniffer.github.io/trustsniffer-security-research/" },
+  "publisher": { "@type": "Organization", "name": "TrustSniffer Security Research", "url": "https://trustsniffer.github.io/trustsniffer-security-research/" },
   "mainEntityOfPage": "https://trustsniffer.github.io/trustsniffer-security-research/research/on-chain-wallet-risk.html"
 }
 </script>
@@ -43,7 +43,7 @@
         <circle cx="28" cy="28" r="3" fill="#22d3ee" opacity=".75"/>
       </svg>
       <span class="brand-text">
-        <span class="brand-name">Trustsniffer<span> Security Research</span></span>
+        <span class="brand-name">TrustSniffer<span> Security Research</span></span>
         <span class="brand-kicker">Open research notes</span>
       </span>
     </a>
@@ -54,7 +54,7 @@
         <li><a href="on-chain-wallet-risk.html" aria-current="page">Wallet Risk</a></li>
         <li><a href="sanctions-screening-research.html">Sanctions</a></li>
         <li><a href="multi-signal-risk-analysis.html">Multi-Signal</a></li>
-        <li><a href="../data/stablecoin-sanctioned-wallets.html">Datasets</a></li>
+        <li><a href="../data/stablecoin-freezes.html">Datasets</a></li>
       </ul>
     </nav>
   </div>
@@ -73,7 +73,7 @@
         <p class="lede">Public ledgers make every transfer observable and almost nothing self-explanatory. This
           note is about the gap between the two: what a transaction graph supports, and where confident
           readings of it go wrong.</p>
-        <p class="article-meta">Published 2026-09-14 · Methodology note · Trustsniffer Security Research</p>
+        <p class="article-meta">Published 2026-09-14 · Methodology note · TrustSniffer Security Research</p>
       </div>
     </header>
 
@@ -177,8 +177,8 @@
           service, with no sanctions designation involved. Conversely, a designated address may never be frozen
           on any particular token contract. When publishing or consuming a list, insist on knowing which of the
           two a row represents — our own
-          <a href="../data/stablecoin-sanctioned-wallets.html">frozen stablecoin wallet dataset</a> keeps them
-          in separate columns for exactly this reason, and the
+          <a href="../data/stablecoin-freezes.html">stablecoin freeze dataset</a> records issuer actions only,
+          and never mixes a sanctions listing into them, for exactly this reason, and the
           <a href="sanctions-screening-research.html">sanctions research note</a> covers the designation side
           in depth.</p>
 
@@ -237,9 +237,9 @@
       <div>
         <h2>Data</h2>
         <ul>
-          <li><a href="../data/stablecoin-sanctioned-wallets.html">Frozen stablecoin wallets</a></li>
-          <li><a href="../data/sanctioned-wallets-ethereum.csv">Ethereum list (CSV)</a></li>
-          <li><a href="../data/sanctioned-wallets-tron.csv">Tron list (CSV)</a></li>
+          <li><a href="../data/stablecoin-freezes.html">Frozen stablecoin wallets</a></li>
+          <li><a href="../data/frozen-wallets-ethereum.csv">Ethereum list (CSV)</a></li>
+          <li><a href="../data/frozen-wallets-tron.csv">Tron list (CSV)</a></li>
         </ul>
       </div>
       <div>

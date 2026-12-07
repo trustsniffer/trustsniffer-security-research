@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trustsniffer Security Research — Web &amp; Blockchain Risk Intelligence</title>
+<title>TrustSniffer Security Research — Web &amp; Blockchain Risk Intelligence</title>
 <meta name="description" content="An open research hub on web intelligence, website risk analysis, on-chain wallet exposure, sanctions research and multi-signal methodology for digital risk investigations.">
 <link rel="canonical" href="https://trustsniffer.github.io/trustsniffer-security-research/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Trustsniffer Security Research">
-<meta property="og:title" content="Trustsniffer Security Research — Web &amp; Blockchain Risk Intelligence">
+<meta property="og:site_name" content="TrustSniffer Security Research">
+<meta property="og:title" content="TrustSniffer Security Research — Web &amp; Blockchain Risk Intelligence">
 <meta property="og:description" content="An open research hub on web intelligence, website risk analysis, on-chain wallet exposure, sanctions research and multi-signal methodology for digital risk investigations.">
 <meta property="og:url" content="https://trustsniffer.github.io/trustsniffer-security-research/">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,7 +21,7 @@
       "@type": "WebSite",
       "@id": "https://trustsniffer.github.io/trustsniffer-security-research/#website",
       "url": "https://trustsniffer.github.io/trustsniffer-security-research/",
-      "name": "Trustsniffer Security Research",
+      "name": "TrustSniffer Security Research",
       "description": "Open research on web intelligence, on-chain wallet risk, sanctions research and multi-signal risk methodology.",
       "inLanguage": "en",
       "publisher": { "@id": "https://trustsniffer.github.io/trustsniffer-security-research/#org" }
@@ -29,7 +29,7 @@
     {
       "@type": "Organization",
       "@id": "https://trustsniffer.github.io/trustsniffer-security-research/#org",
-      "name": "Trustsniffer Security Research",
+      "name": "TrustSniffer Security Research",
       "url": "https://trustsniffer.github.io/trustsniffer-security-research/",
       "sameAs": ["https://trustsniffer.com/", "https://github.com/trustsniffer"]
     }
@@ -52,7 +52,7 @@
         <circle cx="28" cy="28" r="3" fill="#22d3ee" opacity=".75"/>
       </svg>
       <span class="brand-text">
-        <span class="brand-name">Trustsniffer<span> Security Research</span></span>
+        <span class="brand-name">TrustSniffer<span> Security Research</span></span>
         <span class="brand-kicker">Open research notes</span>
       </span>
     </a>
@@ -63,7 +63,7 @@
         <li><a href="research/on-chain-wallet-risk.html">Wallet Risk</a></li>
         <li><a href="research/sanctions-screening-research.html">Sanctions</a></li>
         <li><a href="research/multi-signal-risk-analysis.html">Multi-Signal</a></li>
-        <li><a href="data/stablecoin-sanctioned-wallets.html">Datasets</a></li>
+        <li><a href="data/stablecoin-freezes.html">Datasets</a></li>
       </ul>
     </nav>
   </div>
@@ -92,7 +92,7 @@
         <p>These pages document the methodology side of that problem, in public, for people who do this work:
           fraud and compliance analysts, trust and safety teams, blockchain investigators, and engineers
           building detection systems. They are written by the team behind
-          <a href="https://trustsniffer.com/">Trustsniffer</a>, a platform that analyses website trust
+          <a href="https://trustsniffer.com/">TrustSniffer</a>, a platform that analyses website trust
           signals and on-chain exposure, and they describe the reasoning rather than a product.</p>
         <p>Nothing here is a scoring formula to copy. The useful part of this kind of work is knowing which
           question each signal answers, how confidently, and what evidence has to accompany it before a
@@ -135,10 +135,9 @@
         </article>
         <article class="card">
           <p class="card-tag is-chain">Dataset</p>
-          <h3><a href="data/stablecoin-sanctioned-wallets.html">Sanctioned &amp; Frozen Stablecoin Wallets</a></h3>
-          <p>Open CSV and JSONL lists of USDT and USDC addresses currently frozen on Ethereum and Tron, with
-            sanctions attribution recorded separately from issuer action.</p>
-          <p class="card-more"><a href="data/stablecoin-sanctioned-wallets.html">Open the dataset →</a></p>
+          <h3><a href="data/stablecoin-freezes.html">Stablecoin Freezes and Releases</a></h3>
+          <p>Every USDT and USDC freeze and release on TRON and Ethereum since 2017, with date, transaction and the balance held at the freeze. Updated daily, free to reuse.</p>
+          <p class="card-more"><a href="data/stablecoin-freezes.html">Open the dataset →</a></p>
         </article>
       </div>
     </div>
@@ -172,10 +171,20 @@
           <a href="research/multi-signal-risk-analysis.html">multi-signal page</a> is the one that ties the
           others together, and is a reasonable place to start if you only read one.</p>
         <p>Where a concept is easier to understand against a live example, the pages link to the relevant public
-          Trustsniffer surface. Those links exist because the tools are useful for following along, not because
+          TrustSniffer surface. Those links exist because the tools are useful for following along, not because
           the argument depends on them.</p>
       </div>
     </div>
+  </section>
+<section class="wrap" aria-labelledby="live-h">
+    <h2 id="live-h">The same data, live</h2>
+    <ul>
+      <li><a href="https://trustsniffer.com/usdt-freeze-checker">USDT freeze checker</a>: is this address frozen or blacklisted?</li>
+      <li><a href="https://trustsniffer.com/usdt-freeze-tracker">USDT freeze tracker</a>: wallets flagged before the issuer froze them.</li>
+      <li><a href="https://trustsniffer.com/usdt-freeze-tracker/cases">Freeze cases</a>: frozen wallets that are linked to each other.</li>
+      <li><a href="https://trustsniffer.com/scam-networks">Scam networks</a>: scam websites built from the same toolkit.</li>
+      <li><a href="https://trustsniffer.com/web-intelligence">Website checker</a> and <a href="https://trustsniffer.com/developers">API</a>.</li>
+    </ul>
   </section>
 </main>
 
@@ -194,9 +203,9 @@
       <div>
         <h2>Data</h2>
         <ul>
-          <li><a href="data/stablecoin-sanctioned-wallets.html">Frozen stablecoin wallets</a></li>
-          <li><a href="data/sanctioned-wallets-ethereum.csv">Ethereum list (CSV)</a></li>
-          <li><a href="data/sanctioned-wallets-tron.csv">Tron list (CSV)</a></li>
+          <li><a href="data/stablecoin-freezes.html">Frozen stablecoin wallets</a></li>
+          <li><a href="data/frozen-wallets-ethereum.csv">Ethereum list (CSV)</a></li>
+          <li><a href="data/frozen-wallets-tron.csv">Tron list (CSV)</a></li>
         </ul>
       </div>
       <div>
@@ -204,7 +213,7 @@
         <ul>
           <li><a href="https://github.com/trustsniffer/trustsniffer-security-research">Repository</a></li>
           <li><a href="sitemap.xml">Sitemap</a></li>
-          <li><a href="https://trustsniffer.com/">Trustsniffer</a></li>
+          <li><a href="https://trustsniffer.com/">TrustSniffer</a></li>
         </ul>
       </div>
     </div>
@@ -213,7 +222,7 @@
       advice, and no page asserts that any named domain, address or entity has committed an offence. Risk
       indicators describe observations, not conclusions. Verify any regulatory question against the primary
       source and your own counsel before acting on it.</p>
-    <p class="footer-note">Published by Trustsniffer Security Research · Static site, no trackers, no cookies.</p>
+    <p class="footer-note">Published by TrustSniffer Security Research · Static site, no trackers, no cookies.</p>
   </div>
 </footer>
 </body>

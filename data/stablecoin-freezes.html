@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stablecoin Freezes and Releases: Open USDT and USDC Dataset | TrustSniffer Security Research</title>
+<meta name="description" content="Every USDT and USDC freeze and release recorded on TRON and Ethereum, with date, transaction and the balance held at the freeze. Free CSV and JSON, updated daily, CC BY 4.0.">
+<link rel="canonical" href="https://trustsniffer.github.io/trustsniffer-security-research/data/stablecoin-freezes.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TrustSniffer Security Research">
+<meta property="og:title" content="Stablecoin Freezes and Releases: Open Dataset">
+<meta property="og:description" content="Every USDT and USDC freeze and release recorded on TRON and Ethereum, with date, transaction and the balance held at the freeze. Free CSV and JSON, updated daily, CC BY 4.0.">
+<meta property="og:url" content="https://trustsniffer.github.io/trustsniffer-security-research/data/stablecoin-freezes.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/css/research.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Stablecoin freezes and releases (USDT, USDC)", "description": "Every USDT and USDC freeze and release recorded on TRON and Ethereum, with date, transaction and the balance held at the freeze. Free CSV and JSON, updated daily, CC BY 4.0.", "url": "https://trustsniffer.github.io/trustsniffer-security-research/data/stablecoin-freezes.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "keywords": ["USDT freeze", "Tether blacklist", "USDC freeze", "frozen wallets", "stablecoin", "TRON", "Ethereum"], "creator": {"@type": "Organization", "name": "TrustSniffer", "url": "https://trustsniffer.com"}, "temporalCoverage": "2017-11-28/..", "measurementTechnique": "On-chain blacklist events of the USDT and USDC token contracts", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "name": "stablecoin-freeze-events", "contentUrl": "https://trustsniffer.github.io/trustsniffer-security-research/data/stablecoin-freeze-events.csv"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "name": "frozen-wallets-ethereum", "contentUrl": "https://trustsniffer.github.io/trustsniffer-security-research/data/frozen-wallets-ethereum.csv"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "name": "frozen-wallets-tron", "contentUrl": "https://trustsniffer.github.io/trustsniffer-security-research/data/frozen-wallets-tron.csv"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "name": "frozen-wallets-other-networks", "contentUrl": "https://trustsniffer.github.io/trustsniffer-security-research/data/frozen-wallets-other-networks.csv"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../">
+      <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <line x1="8" y1="28" x2="18" y2="10" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+        <line x1="18" y1="10" x2="28" y2="28" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+        <line x1="8" y1="28" x2="28" y2="28" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+        <circle cx="18" cy="10" r="3.5" fill="#22d3ee"/>
+        <circle cx="8" cy="28" r="3" fill="#22d3ee" opacity=".75"/>
+        <circle cx="28" cy="28" r="3" fill="#22d3ee" opacity=".75"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">TrustSniffer<span> Security Research</span></span>
+        <span class="brand-kicker">Open research notes</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Research sections">
+      <ul>
+        <li><a href="../">Home</a></li>
+        <li><a href="../research/website-risk-intelligence.html">Website Risk</a></li>
+        <li><a href="../research/on-chain-wallet-risk.html">Wallet Risk</a></li>
+        <li><a href="../research/sanctions-screening-research.html">Sanctions</a></li>
+        <li><a href="../research/multi-signal-risk-analysis.html">Multi-Signal</a></li>
+        <li><a href="stablecoin-freezes.html" aria-current="page">Datasets</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Research</a> → Datasets → Frozen stablecoin wallets</nav>
+  </div>
+
+  <article>
+    <header class="article-head">
+      <div class="wrap">
+        <p class="eyebrow">Open dataset · updated daily</p>
+        <h1>Stablecoin Freezes and Releases</h1>
+        <p class="lede">Every time Tether or Circle froze or released an address, as recorded on TRON, Ethereum and
+          five more networks: <!--n:events-->12,582<!--/n--> actions since 2017, each with its date, its
+          transaction and the balance held at the freeze.</p>
+        <p class="article-meta">Last update <!--n:updated-->2026-12-07<!--/n--> · CSV and JSON · CC BY 4.0 · by <a href="https://trustsniffer.com">TrustSniffer</a></p>
+      </div>
+    </header>
+    <div class="wrap">
+      <div class="article-body">
+        <h2>The numbers today</h2>
+        <ul>
+          <li><strong><!--n:frozen_now-->10,929<!--/n--></strong> addresses are frozen right now
+            (<!--n:tron-->7,449<!--/n--> on TRON, <!--n:eth-->3,380<!--/n--> on Ethereum).</li>
+          <li><strong><!--n:released-->1,356<!--/n--></strong> addresses were frozen and later released.</li>
+          <li>The frozen addresses held <strong>$<!--n:usd-->5,476,890,229<!--/n--></strong> in the frozen token at the moment of their freeze.</li>
+        </ul>
+
+        <h2>Downloads</h2>
+        <ul>
+          <li><strong>Every action (history)</strong>: <a href="stablecoin-freeze-events.csv">stablecoin-freeze-events.csv</a>
+            · <a href="stablecoin-freeze-events.jsonl">.jsonl</a></li>
+          <li><strong>Frozen now, TRON</strong>: <a href="frozen-wallets-tron.csv">frozen-wallets-tron.csv</a>
+            · <a href="frozen-wallets-tron.jsonl">.jsonl</a></li>
+          <li><strong>Frozen now, Ethereum</strong>: <a href="frozen-wallets-ethereum.csv">frozen-wallets-ethereum.csv</a>
+            · <a href="frozen-wallets-ethereum.jsonl">.jsonl</a></li>
+          <li><strong>Frozen now, other networks</strong> (USDC): <a href="frozen-wallets-other-networks.csv">frozen-wallets-other-networks.csv</a>
+            · <a href="frozen-wallets-other-networks.jsonl">.jsonl</a></li>
+          <li><strong>Counts and schema</strong>: <a href="dataset-manifest.json">dataset-manifest.json</a></li>
+        </ul>
+
+        <h2>What a row is</h2>
+        <p>One action an issuer executed on a public blockchain: adding an address to the token contract's blacklist
+          (<code>frozen</code>) or removing it (<code>released</code>). Every row carries the transaction that did it, so
+          anyone can verify it on a block explorer.</p>
+        <table>
+          <thead><tr><th>Column</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td><code>time_utc</code></td><td>When the action executed (UTC).</td></tr>
+            <tr><td><code>action</code></td><td><code>frozen</code> or <code>released</code>.</td></tr>
+            <tr><td><code>token</code>, <code>network</code></td><td>USDT or USDC, and the network the contract is on. A freeze is per token and per network.</td></tr>
+            <tr><td><code>address</code></td><td>The address acted on. Ethereum-family addresses are lower-cased.</td></tr>
+            <tr><td><code>tx_hash</code>, <code>tx_url</code></td><td>The transaction, and a link to it.</td></tr>
+            <tr><td><code>balance_at_freeze</code></td><td>Token units held when frozen (one unit is about one US dollar). Empty when not recorded, and for releases.</td></tr>
+          </tbody>
+        </table>
+
+        <h2>What a row is not</h2>
+        <p>It is not a government sanction, it does not say who controls an address, and it does not say why the
+          issuer acted: the issuers do not publish a reason per address. The earlier snapshot of this dataset carried a
+          sanctions column taken from third-party lists; it was removed, so that everything here is our own reading of
+          public blockchains and can be reused freely.</p>
+
+        <h2>Check one address</h2>
+        <p>For a single address, use the free <a href="https://trustsniffer.com/usdt-freeze-checker">USDT freeze checker</a>,
+          or the small open-source tool in this repository, which asks the token contracts directly:
+          <a href="https://github.com/trustsniffer/trustsniffer-security-research/tree/main/tools/freeze-check">tools/freeze-check</a>.</p>
+
+        <h2>See it live</h2>
+        <ul>
+          <li><a href="https://trustsniffer.com/usdt-freeze-tracker">USDT freeze tracker</a>: wallets flagged before the issuer froze them.</li>
+          <li><a href="https://trustsniffer.com/usdt-freeze-tracker/cases">Freeze cases</a>: frozen wallets that are linked to each other.</li>
+          <li><a href="https://trustsniffer.com/wallets">Wallet directory</a>: one page per frozen wallet.</li>
+        </ul>
+
+        <h2>Use and credit</h2>
+        <p>Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: use it for anything,
+          including commercial work, and credit "TrustSniffer" with a link to
+          <a href="https://trustsniffer.com/usdt-freeze-tracker">trustsniffer.com/usdt-freeze-tracker</a>.
+          A freeze can be lifted at any time, so for a decision read the token contract itself.</p>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>Research</h2>
+        <ul>
+          <li><a href="../research/website-risk-intelligence.html">Website Risk Intelligence</a></li>
+          <li><a href="../research/on-chain-wallet-risk.html">On-Chain Wallet Risk</a></li>
+          <li><a href="../research/sanctions-screening-research.html">Sanctions Research</a></li>
+          <li><a href="../research/multi-signal-risk-analysis.html">Multi-Signal Analysis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Data</h2>
+        <ul>
+          <li><a href="stablecoin-freeze-events.csv">Every action (CSV)</a></li>
+          <li><a href="frozen-wallets-ethereum.csv">Ethereum list (CSV)</a></li>
+          <li><a href="frozen-wallets-tron.csv">Tron list (CSV)</a></li>
+          <li><a href="dataset-manifest.json">Dataset manifest (JSON)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="../">Research home</a></li>
+          <li><a href="https://github.com/trustsniffer/trustsniffer-security-research">Repository</a></li>
+          <li><a href="../sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-note"><strong>Research disclaimer.</strong> This dataset records actions issuers took on public blockchains. It does not assert that any address owner has committed an offence, and it is not legal or compliance advice. A freeze can be lifted at any time: verify against the token contract before acting on any row.</p>
+  </div>
+</footer>
+</body>
+</html>
