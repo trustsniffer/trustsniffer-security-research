@@ -74,6 +74,11 @@ to write a finding so that someone can disagree with it on the evidence.
 - [Scam networks](https://trustsniffer.com/scam-networks): scam websites built from the same toolkit
 - [Website checker](https://trustsniffer.com/web-intelligence) and [API](https://trustsniffer.com/developers)
 
+## Our other open projects
+
+- [kitprint](https://github.com/trustsniffer/kitprint): structural fingerprints for phishing-kit scripts, the method behind the scam networks
+- [trustsniffer-extension](https://github.com/trustsniffer/trustsniffer-extension): the source of our browser extension
+
 ## Licence and credit
 
 The data and the texts are under [CC BY 4.0](LICENSE): use them for anything, including commercial work, and credit
