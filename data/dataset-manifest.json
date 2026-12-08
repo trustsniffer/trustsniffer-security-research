@@ -2,16 +2,16 @@
   "dataset": "Stablecoin freezes and releases (USDT, USDC)",
   "publisher": "TrustSniffer",
   "homepage": "https://trustsniffer.com/usdt-freeze-tracker",
-  "generated_at": "2026-12-07T17:07:32.755Z",
+  "generated_at": "2026-12-08T06:10:10.447Z",
   "first_action": "2017-11-28T16:59:39Z",
-  "latest_action": "2026-12-07T17:05:59Z",
+  "latest_action": "2026-12-07T17:43:11Z",
   "license": "CC BY 4.0",
   "attribution": "TrustSniffer (https://trustsniffer.com)",
   "what_a_row_is": "One action an issuer (Tether or Circle) executed on a public blockchain: adding an address to the token contract blacklist (\"frozen\") or removing it (\"released\"). Each row carries the transaction that did it.",
   "what_a_row_is_not": "Not a government sanction, not a statement about who controls the address, and not the reason the issuer acted. The issuers do not publish reasons per address.",
   "files": {
     "stablecoin-freeze-events": {
-      "rows": 12583,
+      "rows": 12584,
       "columns": [
         "time_utc",
         "action",
@@ -25,20 +25,20 @@
       ],
       "by_action": {
         "released": 1357,
-        "frozen": 11226
+        "frozen": 11227
       },
       "by_network": {
-        "ethereum": 3778,
+        "ethereum": 3779,
         "tron": 8705,
         "polygon": 100
       },
       "by_token": {
-        "USDT": 11824,
+        "USDT": 11825,
         "USDC": 759
       }
     },
     "frozen-wallets-ethereum": {
-      "rows": 3381,
+      "rows": 3382,
       "columns": [
         "address",
         "network",
@@ -78,15 +78,15 @@
     }
   },
   "totals": {
-    "frozen_now": 10930,
+    "frozen_now": 10931,
     "released_now": 1356,
-    "balance_at_freeze_of_frozen_now": 5476977856,
+    "balance_at_freeze_of_frozen_now": 5477433902,
     "by_token_frozen_now": {
-      "USDT": 10241,
+      "USDT": 10242,
       "USDC": 689
     },
     "by_network_frozen_now": {
-      "ethereum": 3381,
+      "ethereum": 3382,
       "tron": 7449,
       "polygon": 100
     }
