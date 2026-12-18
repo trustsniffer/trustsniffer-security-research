@@ -2,16 +2,16 @@
   "dataset": "Stablecoin freezes and releases (USDT, USDC)",
   "publisher": "TrustSniffer",
   "homepage": "https://trustsniffer.com/usdt-freeze-tracker",
-  "generated_at": "2026-12-17T06:10:02.462Z",
+  "generated_at": "2026-12-18T06:10:03.046Z",
   "first_action": "2017-11-28T16:59:39Z",
-  "latest_action": "2026-12-17T02:07:23Z",
+  "latest_action": "2026-12-17T20:48:03Z",
   "license": "CC BY 4.0",
   "attribution": "TrustSniffer (https://trustsniffer.com)",
   "what_a_row_is": "One action an issuer (Tether or Circle) executed on a public blockchain: adding an address to the token contract blacklist (\"frozen\") or removing it (\"released\"). Each row carries the transaction that did it.",
   "what_a_row_is_not": "Not a government sanction, not a statement about who controls the address, and not the reason the issuer acted. The issuers do not publish reasons per address.",
   "files": {
     "stablecoin-freeze-events": {
-      "rows": 12749,
+      "rows": 12763,
       "columns": [
         "time_utc",
         "action",
@@ -24,16 +24,16 @@
         "block"
       ],
       "by_action": {
-        "released": 1365,
-        "frozen": 11384
+        "released": 1367,
+        "frozen": 11396
       },
       "by_network": {
         "ethereum": 3831,
-        "tron": 8818,
+        "tron": 8832,
         "polygon": 100
       },
       "by_token": {
-        "USDT": 11977,
+        "USDT": 11991,
         "USDC": 772
       }
     },
@@ -50,7 +50,7 @@
       ]
     },
     "frozen-wallets-tron": {
-      "rows": 7548,
+      "rows": 7558,
       "columns": [
         "address",
         "network",
@@ -78,16 +78,16 @@
     }
   },
   "totals": {
-    "frozen_now": 11080,
-    "released_now": 1364,
-    "balance_at_freeze_of_frozen_now": 5501209195,
+    "frozen_now": 11090,
+    "released_now": 1366,
+    "balance_at_freeze_of_frozen_now": 5498507792,
     "by_token_frozen_now": {
-      "USDT": 10378,
+      "USDT": 10388,
       "USDC": 702
     },
     "by_network_frozen_now": {
       "ethereum": 3432,
-      "tron": 7548,
+      "tron": 7558,
       "polygon": 100
     }
   },
