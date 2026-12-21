@@ -11,12 +11,12 @@ small tool to check any address and four research notes on how to read risk sign
 <!--stats-->
 | | |
 |---|---|
-| Actions recorded (freezes and releases) | 12,782 |
+| Actions recorded (freezes and releases) | 12,784 |
 | Addresses frozen right now | 11,109 |
-| Addresses frozen and later released | 1,366 |
-| Held by the frozen addresses when frozen | $5,501,055,032 |
+| Addresses frozen and later released | 1,367 |
+| Held by the frozen addresses when frozen | $5,501,163,975 |
 | First action | 2017-11-28 |
-| Last update | 2026-12-19 |
+| Last update | 2026-12-21 |
 <!--/stats-->
 
 | File | What it holds |
