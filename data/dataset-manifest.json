@@ -2,16 +2,16 @@
   "dataset": "Stablecoin freezes and releases (USDT, USDC)",
   "publisher": "TrustSniffer",
   "homepage": "https://trustsniffer.com/usdt-freeze-tracker",
-  "generated_at": "2026-12-21T06:10:07.569Z",
+  "generated_at": "2026-12-22T06:10:03.054Z",
   "first_action": "2017-11-28T16:59:39Z",
-  "latest_action": "2026-12-20T13:58:30Z",
+  "latest_action": "2026-12-21T22:45:36Z",
   "license": "CC BY 4.0",
   "attribution": "TrustSniffer (https://trustsniffer.com)",
   "what_a_row_is": "One action an issuer (Tether or Circle) executed on a public blockchain: adding an address to the token contract blacklist (\"frozen\") or removing it (\"released\"). Each row carries the transaction that did it.",
   "what_a_row_is_not": "Not a government sanction, not a statement about who controls the address, and not the reason the issuer acted. The issuers do not publish reasons per address.",
   "files": {
     "stablecoin-freeze-events": {
-      "rows": 12784,
+      "rows": 12803,
       "columns": [
         "time_utc",
         "action",
@@ -24,16 +24,16 @@
         "block"
       ],
       "by_action": {
-        "released": 1368,
-        "frozen": 11416
+        "released": 1369,
+        "frozen": 11434
       },
       "by_network": {
-        "ethereum": 3835,
-        "tron": 8849,
+        "ethereum": 3837,
+        "tron": 8866,
         "polygon": 100
       },
       "by_token": {
-        "USDT": 12012,
+        "USDT": 12031,
         "USDC": 772
       }
     },
@@ -50,7 +50,7 @@
       ]
     },
     "frozen-wallets-tron": {
-      "rows": 7573,
+      "rows": 7590,
       "columns": [
         "address",
         "network",
@@ -78,16 +78,16 @@
     }
   },
   "totals": {
-    "frozen_now": 11109,
-    "released_now": 1367,
-    "balance_at_freeze_of_frozen_now": 5501163975,
+    "frozen_now": 11126,
+    "released_now": 1368,
+    "balance_at_freeze_of_frozen_now": 5560609304,
     "by_token_frozen_now": {
-      "USDT": 10407,
+      "USDT": 10424,
       "USDC": 702
     },
     "by_network_frozen_now": {
       "ethereum": 3436,
-      "tron": 7573,
+      "tron": 7590,
       "polygon": 100
     }
   },
