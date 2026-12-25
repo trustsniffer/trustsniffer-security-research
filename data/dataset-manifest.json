@@ -2,16 +2,16 @@
   "dataset": "Stablecoin freezes and releases (USDT, USDC)",
   "publisher": "TrustSniffer",
   "homepage": "https://trustsniffer.com/usdt-freeze-tracker",
-  "generated_at": "2026-12-24T06:10:03.079Z",
+  "generated_at": "2026-12-25T06:10:02.972Z",
   "first_action": "2017-11-28T16:59:39Z",
-  "latest_action": "2026-12-23T15:42:35Z",
+  "latest_action": "2026-12-24T20:55:59Z",
   "license": "CC BY 4.0",
   "attribution": "TrustSniffer (https://trustsniffer.com)",
   "what_a_row_is": "One action an issuer (Tether or Circle) executed on a public blockchain: adding an address to the token contract blacklist (\"frozen\") or removing it (\"released\"). Each row carries the transaction that did it.",
   "what_a_row_is_not": "Not a government sanction, not a statement about who controls the address, and not the reason the issuer acted. The issuers do not publish reasons per address.",
   "files": {
     "stablecoin-freeze-events": {
-      "rows": 12830,
+      "rows": 12839,
       "columns": [
         "time_utc",
         "action",
@@ -25,20 +25,20 @@
       ],
       "by_action": {
         "released": 1369,
-        "frozen": 11461
+        "frozen": 11470
       },
       "by_network": {
-        "ethereum": 3841,
-        "tron": 8889,
+        "ethereum": 3842,
+        "tron": 8897,
         "polygon": 100
       },
       "by_token": {
-        "USDT": 12058,
+        "USDT": 12067,
         "USDC": 772
       }
     },
     "frozen-wallets-ethereum": {
-      "rows": 3440,
+      "rows": 3441,
       "columns": [
         "address",
         "network",
@@ -50,7 +50,7 @@
       ]
     },
     "frozen-wallets-tron": {
-      "rows": 7613,
+      "rows": 7621,
       "columns": [
         "address",
         "network",
@@ -78,16 +78,16 @@
     }
   },
   "totals": {
-    "frozen_now": 11153,
+    "frozen_now": 11162,
     "released_now": 1368,
-    "balance_at_freeze_of_frozen_now": 5586899428,
+    "balance_at_freeze_of_frozen_now": 5601823565,
     "by_token_frozen_now": {
-      "USDT": 10451,
+      "USDT": 10460,
       "USDC": 702
     },
     "by_network_frozen_now": {
-      "ethereum": 3440,
-      "tron": 7613,
+      "ethereum": 3441,
+      "tron": 7621,
       "polygon": 100
     }
   },
