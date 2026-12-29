@@ -2,16 +2,16 @@
   "dataset": "Stablecoin freezes and releases (USDT, USDC)",
   "publisher": "TrustSniffer",
   "homepage": "https://trustsniffer.com/usdt-freeze-tracker",
-  "generated_at": "2026-12-25T06:10:02.972Z",
+  "generated_at": "2026-12-29T06:10:09.550Z",
   "first_action": "2017-11-28T16:59:39Z",
-  "latest_action": "2026-12-24T20:55:59Z",
+  "latest_action": "2026-12-29T00:49:51Z",
   "license": "CC BY 4.0",
   "attribution": "TrustSniffer (https://trustsniffer.com)",
   "what_a_row_is": "One action an issuer (Tether or Circle) executed on a public blockchain: adding an address to the token contract blacklist (\"frozen\") or removing it (\"released\"). Each row carries the transaction that did it.",
   "what_a_row_is_not": "Not a government sanction, not a statement about who controls the address, and not the reason the issuer acted. The issuers do not publish reasons per address.",
   "files": {
     "stablecoin-freeze-events": {
-      "rows": 12839,
+      "rows": 12856,
       "columns": [
         "time_utc",
         "action",
@@ -25,15 +25,15 @@
       ],
       "by_action": {
         "released": 1369,
-        "frozen": 11470
+        "frozen": 11487
       },
       "by_network": {
         "ethereum": 3842,
-        "tron": 8897,
+        "tron": 8914,
         "polygon": 100
       },
       "by_token": {
-        "USDT": 12067,
+        "USDT": 12084,
         "USDC": 772
       }
     },
@@ -50,7 +50,7 @@
       ]
     },
     "frozen-wallets-tron": {
-      "rows": 7621,
+      "rows": 7638,
       "columns": [
         "address",
         "network",
@@ -78,16 +78,16 @@
     }
   },
   "totals": {
-    "frozen_now": 11162,
+    "frozen_now": 11179,
     "released_now": 1368,
-    "balance_at_freeze_of_frozen_now": 5601823565,
+    "balance_at_freeze_of_frozen_now": 5603653053,
     "by_token_frozen_now": {
-      "USDT": 10460,
+      "USDT": 10477,
       "USDC": 702
     },
     "by_network_frozen_now": {
       "ethereum": 3441,
-      "tron": 7621,
+      "tron": 7638,
       "polygon": 100
     }
   },
